@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Estilo geral da página */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #7B68EE;
+  margin-bottom: 150px;
+}
+
+.login-container {
+    background-color: white;
+    border-radius: 10px;
+    margin: 75px;
+    padding: 75px;
+    margin-left: 30px;
+}
+
+.login {
+  margin-right: 50px;
+  margin-top: 50px;
+}
+
+.input-group {
+  margin-top: 50px;
+  padding-right: 50px;
+  border-radius: 20px;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+
+
+
+button {
+  border: none;
+  border-radius: 10px;
+  background-color: #7B68EE;
+  cursor: pointer;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  width: 400px;
+  font-size: 25px;
+}
+
+input {
+  font-size: 20px;
+  border-radius: 20px;
+}
+
+p {
+  margin-left: 75px;
+}
+
+.login {
+  margin-left: 135px;
+  font-size: 20px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
